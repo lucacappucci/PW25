@@ -1,12 +1,10 @@
-TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
-PROJECT WORK 2026-2027 Luca cappucci 0312402077
-
+# PROJECT WORK 2026-2027 Luca cappucci 0312402077
+# TEMA 1 
+# TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
 PW25/ANALISI_PW25.xlsx -> Foglio di calcolo
-
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
-Due script Python da riga di comando per analizzare dati tabellari
-Sono stati sviluppati come contenuto aggiuntivo del PW
+Due script Python per analizzare dati tabellari
 
 > **[Titolo della tesi]** – [Nome Cognome], [Corso di laurea], [Università], A.A. [anno]
 
