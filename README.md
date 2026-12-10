@@ -28,18 +28,11 @@ Due script Python per analizzare dati tabellari
 | `src/analisi_chiquadrato.py` | svolge un'analisi tra due variabili: letti i dati in input da un file .csv, costruisce la tabella di contingenza, crea la tabella delle frequenze attese e calcola i valori del chi quadrato e p-value, dando un esito per stabilire se tra le due variabili esiste o meno una dipendenza. |
 | `src/analisi_correlazione.py` | calcola le medie, le varianze e la covarianza, il coefficiente di correlazione r di Pearson e il coefficiente di determinazione R², fornendo un'interpretazione sul verso e sull'intensità della relazione tra le due variabili. |
 
-| Libreria | Utilizzo |
-|---|---|
-| [`pandas`](https://pandas.pydata.org/) |  legge i file csv, pulisce i dati, costruisce e stampa le tabelle |
-| [`scipy`](https://scipy.org/) | Funzione `scipy.stats.chi2_contingency` calcola il chi quadrato e p-value |
-
-Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria standard di Python.
 
 ## Requisiti
 
 - **Python 3.9 o superiore**
 - **pip**
-
 
 ### Linux 
 
@@ -54,7 +47,12 @@ sudo apt install -y python3.12-venv python3-pip
 ```powershell
 winget install Python.Python.3.12
 ```
+| Libreria | Utilizzo |
+|---|---|
+| [`pandas`](https://pandas.pydata.org/) |  legge i file csv, pulisce i dati, costruisce e stampa le tabelle |
+| [`scipy`](https://scipy.org/) | Funzione `scipy.stats.chi2_contingency` calcola il chi quadrato e p-value |
 
+Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria standard di Python.
 
 ## Installazione
 
