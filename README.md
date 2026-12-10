@@ -1,11 +1,15 @@
 # PROJECT WORK 2026-2027 Luca Cappucci 0312402077
 # TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
+> **Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani** – Luca Cappucci, Informatica per le Aziende Digitali l-31, Università Pegaso, A.A. 2026-2027
+> 
+
 PW25/ANALISI_PW25.xlsx -> Foglio di calcolo
+
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
 Due script Python per analizzare dati tabellari
 
-> **[Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani]** – [Luca Cappucci], [Informatica per le Aziende Digitali l-31], [Università Pegaso], A.A. [2026-2027]
+
 
 | Script | Cosa fa |
 |---|---|
