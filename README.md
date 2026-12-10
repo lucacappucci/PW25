@@ -32,8 +32,23 @@ Due script Python per analizzare dati tabellari
 ## Requisiti
 
 - **Python 3.9 o superiore**
-- **python3.12-venv**
-- **python3-pip**
+- **pip**
+
+
+### Linux 
+
+```bash
+sudo apt-get update
+sudo apt install -y python3.12-venv python3-pip
+```
+
+### Windows (PowerShell)
+
+In alternativa, da PowerShell:
+
+```powershell
+winget install Python.Python.3.12
+```
 
 | Libreria | Utilizzo |
 |---|---|
@@ -43,16 +58,33 @@ Due script Python per analizzare dati tabellari
 Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria standard di Python.
 
 ## Installazione
+## Installazione
+
+### Linux / macOS
 
 ```bash
 # 1. Clona il repository
 git clone https://github.com/lucacappucci/PW25.git
 cd PW25
 
-# 2. Crea e attiva un ambiente virtuale
+# 2. Crea e attiva l'ambiente virtuale
 python3 -m venv venv
-source venv/bin/activate          # Linux / macOS
-# venv\Scripts\activate           # Windows (cmd o PowerShell)
+source venv/bin/activate
+
+# 3. Installa le dipendenze
+pip install -r requirements.txt
+```
+
+### Windows (PowerShell)
+
+```powershell
+# 1. Clona il repository
+git clone https://github.com/lucacappucci/PW25.git
+cd PW25
+
+# 2. Crea e attiva l'ambiente virtuale
+python -m venv venv
+venv\Scripts\Activate.ps1
 
 # 3. Installa le dipendenze
 pip install -r requirements.txt
