@@ -7,7 +7,7 @@
 
 ## Indice
 
-- [Foglio di calcolo](#ANALISI_PW25.xlsx)
+- [Foglio di calcolo](#Foglio di calcolo)
 - [Requisiti](#requisiti)
 - [Installazione](#installazione)
 - [Formato dei file CSV](#formato-dei-file-csv)
