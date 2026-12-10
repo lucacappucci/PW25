@@ -22,7 +22,7 @@
 
 ## Foglio di calcolo
 
-- Tutto il processo di analisi richiesto dalla traccia è stato eseguito su un [Foglio Excel](docs/ANALISI_PW25.xlsx)
+- Tutto il processo di analisi richiesto dalla traccia è stato eseguito su un [Foglio Excel(PW25/ANALISI_PW25.xlsx)](docs/ANALISI_PW25.xlsx)
 
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
