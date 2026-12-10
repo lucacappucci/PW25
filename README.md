@@ -70,8 +70,8 @@ pip install -r requirements.txt
 ## Uso
 
 
-python3 src/analisi_chiquadrato.py <file.csv>
-python3 src/analisi_correlazione.py <file.csv>
+-python3 src/analisi_chiquadrato.py <file.csv>
+-python3 src/analisi_correlazione.py <file.csv>
 
 
 Su Windows usa `python` al posto di `python3`.
