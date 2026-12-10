@@ -102,12 +102,21 @@ pip install -r requirements.txt
 
 ## Uso
 
+Attiva prima l'ambiente virtuale (vedi [Requisiti e installazione](#requisiti-e-installazione)).
 
--python3 src/analisi_chiquadrato.py <file.csv>
--python3 src/analisi_correlazione.py <file.csv>
+### Linux / macOS
 
+```bash
+python3 src/analisi_chiquadrato.py data/<file.csv>
+python3 src/analisi_correlazione.py data/<file.csv>
+```
 
-Su Windows usa `python` al posto di `python3`.
+### Windows (PowerShell)
+
+```powershell
+python src\analisi_chiquadrato.py data\<file.csv>
+python src\analisi_correlazione.py data\<file.csv>
+```
 
 ## Esempi e CSV inclusi
 
