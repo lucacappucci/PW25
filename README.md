@@ -44,8 +44,8 @@ Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria sta
 
 ```bash
 # 1. Clona il repository
-git clone https://github.com/<tuo-utente>/<nome-repository>.git
-cd <nome-repository>
+git clone https://github.com/lucacappucci/PW25.git
+cd PW25
 
 # 2. Crea e attiva un ambiente virtuale
 python3 -m venv venv
