@@ -21,7 +21,10 @@
 
 
 ## Foglio di calcolo
+
 - Tutto il processo di analisi richiesto dalla traccia è stato eseguito su un [Foglio Excel](docs/ANALISI_PW25.xlsx)
+- Le librerie elencate in `requirements.txt`:
+
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
 Due script Python per analizzare dati tabellari
