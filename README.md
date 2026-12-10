@@ -32,7 +32,8 @@ Due script Python per analizzare dati tabellari
 ## Requisiti
 
 - **Python 3.9 o superiore**
-- python3.12-venv python3-pip
+- **python3.12-venv**
+- **python3-pip**
 
 | Libreria | Utilizzo |
 |---|---|
