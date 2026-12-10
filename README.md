@@ -32,7 +32,6 @@ Due script Python per analizzare dati tabellari
 ## Requisiti
 
 - **Python 3.9 o superiore**
-- Le librerie elencate in `requirements.txt`:
 
 | Libreria | Perché serve |
 |---|---|
