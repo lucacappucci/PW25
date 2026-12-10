@@ -5,13 +5,10 @@
 > 
 
 
-
-
-
 ## Indice
 
-- [Requisiti](#requisiti)
 - [Foglio di calcolo](#ANALISI_PW25.xlsx)
+- [Requisiti](#requisiti)
 - [Installazione](#installazione)
 - [Formato dei file CSV](#formato-dei-file-csv)
 - [Uso](#uso)
@@ -22,6 +19,9 @@
 - [Struttura del repository](#struttura-del-repository)
 - [Licenza](#licenza)
 
+
+## Foglio di calcolo
+- Tutto il processo di analisi richiesto dalla traccia è stato eseguito su un [Foglio Excel](docs/ANALISI_PW25.xlsx)
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
 Due script Python per analizzare dati tabellari
