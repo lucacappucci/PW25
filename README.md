@@ -33,7 +33,7 @@ Due script Python per analizzare dati tabellari
 
 - **Python 3.9 o superiore**
 
-| Libreria | Perché serve |
+| Libreria | Utilizzo |
 |---|---|
 | [`pandas`](https://pandas.pydata.org/) |  legge i file csv, pulisce i dati, costruisce e stampa le tabelle |
 | [`scipy`](https://scipy.org/) | Funzione `scipy.stats.chi2_contingency` calcola il chi quadrato e p-value |
