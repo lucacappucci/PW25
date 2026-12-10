@@ -1,17 +1,16 @@
-# PROJECT WORK 2026-2027 Luca cappucci 0312402077
-# TEMA 1 
-# TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
+# PROJECT WORK 2026-2027 Luca Cappucci 0312402077
+# TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
 PW25/ANALISI_PW25.xlsx -> Foglio di calcolo
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
 Due script Python per analizzare dati tabellari
 
-> **[Titolo della tesi]** – [Nome Cognome], [Corso di laurea], [Università], A.A. [anno]
+> **[Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani]** – [Luca Cappucci], [Informatica per le Aziende Digitali l-31], [Università Pegaso], A.A. [2026-2027]
 
 | Script | Cosa fa |
 |---|---|
-| `src/analisi_chiquadrato.py` | Test del **chi quadrato** tra due variabili |
-| `src/analisi_correlazione.py` | Medie, varianze, covarianza, **r di Pearson** e **R²** tra due variabili numeriche |
+| `src/analisi_chiquadrato.py` | svolge un'analisi tra due variabili: letti i dati in input da un file .csv, costruisce la tabella di contingenza, crea la tabella delle frequenze attese e calcola i valori del chi quadrato e p-value, dando un esito per stabilire se tra le due variabili esiste o meno una dipendenza. |
+| `src/analisi_correlazione.py` | calcola le medie, le varianze e la covarianza, il coefficiente di correlazione r di Pearson e il coefficiente di determinazione R², fornendo un'interpretazione sul verso e sull'intensità della relazione tra le due variabili. |
 
 ## Indice
 
