@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 ## Uso
 
-Attiva prima l'ambiente virtuale (vedi [Requisiti e installazione](#requisiti-e-installazione)).
+Attiva prima l'ambiente virtuale (vedi [Requisiti e installazione](#requisiti))
 
 ### Linux / macOS
 
