@@ -44,7 +44,6 @@ sudo apt install -y python3.12-venv python3-pip
 
 ### Windows (PowerShell)
 
-In alternativa, da PowerShell:
 
 ```powershell
 winget install Python.Python.3.12
