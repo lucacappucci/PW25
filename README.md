@@ -1,9 +1,26 @@
-# PROJECT WORK 2026-2027 Luca Cappucci 0312402077
+# PROJECT WORK Luca Cappucci 0312402077
 # TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
-> **Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani** – Luca Cappucci, Informatica per le Aziende Digitali l-31, Università Pegaso, A.A. 2026-2027
+> **Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani**
+>  Luca Cappucci, Informatica per le Aziende Digitali L-31, Università Pegaso, A.A. 2026-2027
 > 
 
-PW25/ANALISI_PW25.xlsx -> Foglio di calcolo
+
+
+
+
+## Indice
+
+- [Requisiti](#requisiti)
+- [Foglio di calcolo](#ANALISI_PW25.xlsx)
+- [Installazione](#installazione)
+- [Formato dei file CSV](#formato-dei-file-csv)
+- [Uso](#uso)
+- [Esempi e CSV inclusi](#esempi-e-csv-inclusi)
+- [Gestione degli errori](#gestione-degli-errori)
+- [Test automatici](#test-automatici)
+- [Limiti noti](#limiti-noti)
+- [Struttura del repository](#struttura-del-repository)
+- [Licenza](#licenza)
 
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
@@ -15,19 +32,6 @@ Due script Python per analizzare dati tabellari
 |---|---|
 | `src/analisi_chiquadrato.py` | svolge un'analisi tra due variabili: letti i dati in input da un file .csv, costruisce la tabella di contingenza, crea la tabella delle frequenze attese e calcola i valori del chi quadrato e p-value, dando un esito per stabilire se tra le due variabili esiste o meno una dipendenza. |
 | `src/analisi_correlazione.py` | calcola le medie, le varianze e la covarianza, il coefficiente di correlazione r di Pearson e il coefficiente di determinazione R², fornendo un'interpretazione sul verso e sull'intensità della relazione tra le due variabili. |
-
-## Indice
-
-- [Requisiti](#requisiti)
-- [Installazione](#installazione)
-- [Formato dei file CSV](#formato-dei-file-csv)
-- [Uso](#uso)
-- [Esempi e CSV inclusi](#esempi-e-csv-inclusi)
-- [Gestione degli errori](#gestione-degli-errori)
-- [Test automatici](#test-automatici)
-- [Limiti noti](#limiti-noti)
-- [Struttura del repository](#struttura-del-repository)
-- [Licenza](#licenza)
 
 ## Requisiti
 
