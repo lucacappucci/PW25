@@ -19,7 +19,6 @@
 ## Foglio di calcolo
 
 - Tutto il processo di analisi richiesto dalla traccia è stato eseguito su un Foglio Excel [PW25/ANALISI_PW25.xlsx](docs/ANALISI_PW25.xlsx)
-
 # Analisi statistica: test del chi quadrato e correlazione di Pearson
 
 Due script Python per analizzare dati tabellari
@@ -28,6 +27,13 @@ Due script Python per analizzare dati tabellari
 |---|---|
 | `src/analisi_chiquadrato.py` | svolge un'analisi tra due variabili: letti i dati in input da un file .csv, costruisce la tabella di contingenza, crea la tabella delle frequenze attese e calcola i valori del chi quadrato e p-value, dando un esito per stabilire se tra le due variabili esiste o meno una dipendenza. |
 | `src/analisi_correlazione.py` | calcola le medie, le varianze e la covarianza, il coefficiente di correlazione r di Pearson e il coefficiente di determinazione R², fornendo un'interpretazione sul verso e sull'intensità della relazione tra le due variabili. |
+
+| Libreria | Utilizzo |
+|---|---|
+| [`pandas`](https://pandas.pydata.org/) |  legge i file csv, pulisce i dati, costruisce e stampa le tabelle |
+| [`scipy`](https://scipy.org/) | Funzione `scipy.stats.chi2_contingency` calcola il chi quadrato e p-value |
+
+Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria standard di Python.
 
 ## Requisiti
 
@@ -49,14 +55,7 @@ sudo apt install -y python3.12-venv python3-pip
 winget install Python.Python.3.12
 ```
 
-| Libreria | Utilizzo |
-|---|---|
-| [`pandas`](https://pandas.pydata.org/) |  legge i file csv, pulisce i dati, costruisce e stampa le tabelle |
-| [`scipy`](https://scipy.org/) | Funzione `scipy.stats.chi2_contingency` calcola il chi quadrato e p-value |
 
-Le altre librerie importate (`sys`, `re`, `math`) fanno parte della libreria standard di Python.
-
-## Installazione
 ## Installazione
 
 ### Linux / macOS
@@ -88,6 +87,9 @@ venv\Scripts\Activate.ps1
 # 3. Installa le dipendenze
 pip install -r requirements.txt
 ```
+### Note
+
+- Senza git: dalla pagina del repository clicca **Code → Download ZIP**, estrai l'archivio e apri il terminale nella cartella estratta.
 
 ## Formato dei file CSV
 
