@@ -1,8 +1,9 @@
-# PROJECT WORK Luca Cappucci 0312402077
+# PROJECT WORK
 # TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
-> **Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani**
->  Luca Cappucci, Informatica per le Aziende Digitali L-31, Università Pegaso, A.A. 2026-2027
-> 
+> Titolo: Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani
+> Autore: Luca Cappucci 
+> Matricola: 0312402077
+> A.A. 2026-2027
 
 
 ## Indice
@@ -116,6 +117,4 @@ python src\analisi_correlazione.py data\<file.csv>
 
 La cartella `data/` contiene file di esempio che servono a mostrare sia la gestione ordinaria sia la gestione degli errori dei due scripts.
 
-
-```
 
