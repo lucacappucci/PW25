@@ -1,8 +1,8 @@
 # PROJECT WORK
 # TEMA 1 TRACCIA 25: Data center per l’intelligenza artificiale: rilevazione sul campo e analisi statistica della percezione pubblica in Italia
-> Titolo: Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani
-> Autore: Luca Cappucci 
-> Matricola: 0312402077
+> Titolo: Data center per l’intelligenza artificiale: conoscenza, percezione degli impatti e accettabilità sociale in un campione di 30 cittadini italiani\
+> Autore: Luca Cappucci \
+> Matricola: 0312402077\
 > A.A. 2026-2027
 
 
