@@ -13,7 +13,6 @@
 - [Formato dei file CSV](#formato-dei-file-csv)
 - [Uso](#uso)
 - [Esempi e CSV inclusi](#esempi-e-csv-inclusi)
-- [Struttura del repository](#struttura-del-repository)
 
 
 ## Foglio di calcolo
@@ -94,9 +93,6 @@ pip install -r requirements.txt
 - Il **separatore** viene rilevato in automatico tra `;`, `tab`, `|` e `,`. Deve essere lo stesso in tutte le righe.
 - Nella **prima riga** ci sono le intestazioni; vengono usate solo le **prime due colonne** (X e Y), le altre sono ignorate.
 - I valori devono essere **numerici**. Le righe con celle vuote o non numeriche vengono escluse e il loro numero viene stampato a video.
-- Il separatore decimale deve essere il **punto** (`3.5`, non `3,5`).
-- Per il chi quadrato, un valore **> 0** viene considerato «sì» e un valore **≤ 0** «no». Vanno bene quindi sia colonne 0/1 sia scale (ad esempio 0–5).
-- Per il chi quadrato, dai nomi delle colonne vengono tolti il codice iniziale della domanda (es. `D1.`, `Q3:`) e il testo tra parentesi, in modo che l'output sia leggibile.
 
 ## Uso
 
@@ -118,23 +114,8 @@ python src\analisi_correlazione.py data\<file.csv>
 
 ## Esempi e CSV inclusi
 
-La cartella `data/` contiene file di esempio servono a mostrare la gestione ordinaria e degli errori.
+La cartella `data/` contiene file di esempio che servono a mostrare sia la gestione ordinaria sia la gestione degli errori dei due scripts.
 
-
-## Struttura del repository
-
-```
-.
-├── README.md
-├── requirements.txt
-├── src/
-│   ├── analisi_chiquadrato.py
-│   └── analisi_correlazione.py
-├── data/
-│   ├── file
-│   ├──  file
-├── docs/
-│   ├── ANALISI_PW25.xlsx
 
 ```
 
