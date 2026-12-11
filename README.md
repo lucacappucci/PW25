@@ -115,6 +115,6 @@ python src\analisi_correlazione.py data\<file.csv>
 
 ## Esempi e CSV inclusi
 
-La cartella [/data](daata/) contiene file di esempio che servono a mostrare sia la gestione ordinaria sia la gestione degli errori dei due scripts.
+La cartella [/data](data/) contiene file di esempio che servono a mostrare sia la gestione ordinaria sia la gestione degli errori dei due scripts.
 
 
