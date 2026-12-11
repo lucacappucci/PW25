@@ -87,8 +87,7 @@ pip install -r requirements.txt
 ```
 ### Note
 
-- Senza git: dalla pagina del repository clicca **Code → Download ZIP**, estrai l'archivio e apri il terminale nella cartella estratta.
-
+- Senza git: dalla pagina del repository clicca **Code → Download ZIP**
 ## Formato dei file CSV
 
 - Il **separatore** viene rilevato in automatico tra `;`, `tab`, `|` e `,`. Deve essere lo stesso in tutte le righe.
