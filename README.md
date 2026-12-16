@@ -90,9 +90,9 @@ pip install -r requirements.txt
 - Senza git: dalla pagina del repository clicca **Code → Download ZIP**
 ## Formato dei file CSV
 
-- Il **separatore** viene rilevato in automatico tra `;`, `tab`, `|` e `,`. Deve essere lo stesso in tutte le righe.
+- Il **separatore** viene rilevato in automatico tra `;`, `tab`, `|` e `,` e deve essere lo stesso in tutte le righe.
 - Nella **prima riga** ci sono le intestazioni; vengono usate solo le **prime due colonne** (X e Y), le altre sono ignorate.
-- I valori devono essere **numerici**. Le righe con celle vuote o non numeriche vengono escluse e il loro numero viene stampato a video.
+- I valori devono essere **numerici**. Le righe con celle vuote o non numeriche vengono escluse.
 
 ## Uso
 
